@@ -1,6 +1,6 @@
 {
-	"name": "Антон! С днем рождения!",
-	"short_name": "Антон! С днем рождения!",
+	"name": "Лучший девичник для невесты",
+	"short_name": "Лучший девичник для невесты",
 	"description": "",
 	"start_url": "index.html",
 	"display": "fullscreen",
@@ -8,7 +8,7 @@
 	"background_color": "#ffffff",
 	"icons": [
 		{
-			"src": "icons/10580B76-BAFB-4485-8B20-D2F36AB047D1 (1)_128x128.png",
+			"src": "icons/60FF4AC2-3F5D-44A0-9E92-76BD348B2198 (1) (1)_128x128.png",
 			"sizes": "128x128",
 			"type": "image/png"
 		}
